@@ -1,0 +1,442 @@
+{
+  "greedy_libri": {
+    "wer": 0.11195306770960645,
+    "cer": 0.03807955040937939
+  },
+  "beam_widths": {
+    "1": {
+      "wer": 0.11219750672207285,
+      "cer": 0.03798265587907563
+    },
+    "3": {
+      "wer": 0.11121975067220728,
+      "cer": 0.037788866818468096
+    },
+    "10": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "50": {
+      "wer": 0.1109753116597409,
+      "cer": 0.03769197228816433
+    }
+  },
+  "beam_libri": {
+    "wer": 0.1107308726472745,
+    "cer": 0.03769197228816433
+  },
+  "temp_libri_greedy": {
+    "0.5": {
+      "wer": 0.11195306770960645,
+      "cer": 0.03807955040937939
+    },
+    "0.8": {
+      "wer": 0.11195306770960645,
+      "cer": 0.03807955040937939
+    },
+    "1.0": {
+      "wer": 0.11195306770960645,
+      "cer": 0.03807955040937939
+    },
+    "1.2": {
+      "wer": 0.11195306770960645,
+      "cer": 0.03807955040937939
+    },
+    "1.5": {
+      "wer": 0.11195306770960645,
+      "cer": 0.03807955040937939
+    },
+    "2.0": {
+      "wer": 0.11195306770960645,
+      "cer": 0.03807955040937939
+    }
+  },
+  "sf_sweep": {
+    "a0.01_b0.0": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "a0.01_b0.5": {
+      "wer": 0.11024199462234173,
+      "cer": 0.037546630492708684
+    },
+    "a0.01_b1.0": {
+      "wer": 0.11195306770960645,
+      "cer": 0.037788866818468096
+    },
+    "a0.01_b1.5": {
+      "wer": 0.1131752627719384,
+      "cer": 0.03798265587907563
+    },
+    "a0.05_b0.0": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "a0.05_b0.5": {
+      "wer": 0.11024199462234173,
+      "cer": 0.037498183227556804
+    },
+    "a0.05_b1.0": {
+      "wer": 0.11195306770960645,
+      "cer": 0.037740419553316217
+    },
+    "a0.05_b1.5": {
+      "wer": 0.1131752627719384,
+      "cer": 0.03798265587907563
+    },
+    "a0.1_b0.0": {
+      "wer": 0.11024199462234173,
+      "cer": 0.03769197228816433
+    },
+    "a0.1_b0.5": {
+      "wer": 0.10999755560987534,
+      "cer": 0.037449735962404924
+    },
+    "a0.1_b1.0": {
+      "wer": 0.11219750672207285,
+      "cer": 0.037740419553316217
+    },
+    "a0.1_b1.5": {
+      "wer": 0.1131752627719384,
+      "cer": 0.03798265587907563
+    },
+    "a0.5_b0.0": {
+      "wer": 0.11170862869714006,
+      "cer": 0.037788866818468096
+    },
+    "a0.5_b0.5": {
+      "wer": 0.11048643363480812,
+      "cer": 0.037546630492708684
+    },
+    "a0.5_b1.0": {
+      "wer": 0.11048643363480812,
+      "cer": 0.037546630492708684
+    },
+    "a0.5_b1.5": {
+      "wer": 0.11268638474700562,
+      "cer": 0.03793420861392374
+    },
+    "a1.0_b0.0": {
+      "wer": 0.11390857980933757,
+      "cer": 0.0383217867351388
+    },
+    "a1.0_b0.5": {
+      "wer": 0.11146418968467367,
+      "cer": 0.03788576134877186
+    },
+    "a1.0_b1.0": {
+      "wer": 0.10999755560987534,
+      "cer": 0.037449735962404924
+    },
+    "a1.0_b1.5": {
+      "wer": 0.11048643363480812,
+      "cer": 0.037498183227556804
+    },
+    "a2.0_b0.0": {
+      "wer": 0.1178196040087998,
+      "cer": 0.0391453902427208
+    },
+    "a2.0_b0.5": {
+      "wer": 0.1156196528966023,
+      "cer": 0.03870936485635386
+    },
+    "a2.0_b1.0": {
+      "wer": 0.11244194573453924,
+      "cer": 0.03807955040937939
+    },
+    "a2.0_b1.5": {
+      "wer": 0.11170862869714006,
+      "cer": 0.03788576134877186
+    },
+    "a5.0_b0.0": {
+      "wer": 0.3793693473478367,
+      "cer": 0.09360011627343637
+    },
+    "a5.0_b0.5": {
+      "wer": 0.2969934001466634,
+      "cer": 0.07678891526573325
+    },
+    "a5.0_b1.0": {
+      "wer": 0.2525054998777805,
+      "cer": 0.06729325129596435
+    },
+    "a5.0_b1.5": {
+      "wer": 0.2129063798582254,
+      "cer": 0.05866963809892931
+    }
+  },
+  "best_sf_alpha": 0.1,
+  "best_sf_beta": 0.5,
+  "4gram_sf_libri": {
+    "wer": 0.10999755560987534,
+    "cer": 0.037449735962404924
+  },
+  "rs_sweep": {
+    "a0.01_b0.0": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "a0.01_b0.5": {
+      "wer": 0.11024199462234173,
+      "cer": 0.037546630492708684
+    },
+    "a0.01_b1.0": {
+      "wer": 0.1109753116597409,
+      "cer": 0.03759507775786057
+    },
+    "a0.01_b1.5": {
+      "wer": 0.10999755560987534,
+      "cer": 0.03740128869725304
+    },
+    "a0.05_b0.0": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "a0.05_b0.5": {
+      "wer": 0.11024199462234173,
+      "cer": 0.037546630492708684
+    },
+    "a0.05_b1.0": {
+      "wer": 0.1109753116597409,
+      "cer": 0.03759507775786057
+    },
+    "a0.05_b1.5": {
+      "wer": 0.10999755560987534,
+      "cer": 0.03740128869725304
+    },
+    "a0.1_b0.0": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "a0.1_b0.5": {
+      "wer": 0.11024199462234173,
+      "cer": 0.037546630492708684
+    },
+    "a0.1_b1.0": {
+      "wer": 0.1109753116597409,
+      "cer": 0.03759507775786057
+    },
+    "a0.1_b1.5": {
+      "wer": 0.10999755560987534,
+      "cer": 0.037449735962404924
+    },
+    "a0.5_b0.0": {
+      "wer": 0.11219750672207285,
+      "cer": 0.03788576134877186
+    },
+    "a0.5_b0.5": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "a0.5_b1.0": {
+      "wer": 0.11024199462234173,
+      "cer": 0.037546630492708684
+    },
+    "a0.5_b1.5": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03759507775786057
+    },
+    "a1.0_b0.0": {
+      "wer": 0.11341970178440479,
+      "cer": 0.03803110314422751
+    },
+    "a1.0_b0.5": {
+      "wer": 0.1107308726472745,
+      "cer": 0.037740419553316217
+    },
+    "a1.0_b1.0": {
+      "wer": 0.11048643363480812,
+      "cer": 0.03764352502301245
+    },
+    "a1.0_b1.5": {
+      "wer": 0.1109753116597409,
+      "cer": 0.03759507775786057
+    },
+    "a2.0_b0.0": {
+      "wer": 0.11513077487166952,
+      "cer": 0.0383217867351388
+    },
+    "a2.0_b0.5": {
+      "wer": 0.11366414079687118,
+      "cer": 0.03807955040937939
+    },
+    "a2.0_b1.0": {
+      "wer": 0.11268638474700562,
+      "cer": 0.03793420861392374
+    },
+    "a2.0_b1.5": {
+      "wer": 0.1107308726472745,
+      "cer": 0.03769197228816433
+    },
+    "a5.0_b0.0": {
+      "wer": 0.12124175018332926,
+      "cer": 0.03909694297756892
+    },
+    "a5.0_b0.5": {
+      "wer": 0.11830848203373258,
+      "cer": 0.038806259386657625
+    },
+    "a5.0_b1.0": {
+      "wer": 0.11806404302126619,
+      "cer": 0.03866091759120198
+    },
+    "a5.0_b1.5": {
+      "wer": 0.11684184795893425,
+      "cer": 0.03851557579574633
+    }
+  },
+  "best_rs_alpha": 0.01,
+  "best_rs_beta": 1.5,
+  "qualitative_libri": [
+    {
+      "idx": 14,
+      "ref": "the kick he had received was a foretaste of what he might expect and after a little consideration he came to the conclusion that his duty was to escape and get back to the cutter as quickly as he could",
+      "beam": "the kickhe had received was a foretaste of what he might expect and after a little consideration he came to the conclusion that his duty was to escape and get back to the cutter as quickly as he could",
+      "sf": "the kickhe had received was a foretaste of what he might expect and after a little consideration he came to the conclusion that his duty was to escape and get back to the cutter as quickly as he could",
+      "rs": "the kick he had received was a fore taste of what he might expect and after a little consideration he came to the conclusion that his duty was to escape and get back to the cutter as quickly as he could"
+    },
+    {
+      "idx": 24,
+      "ref": "a fellow who was shut up in prison for life might do it he said but not in a case like this",
+      "beam": "a fellow who as shut up in prison for life might doit he said but not in a case like this",
+      "sf": "a fellow who as shut up in prison for life might do it he said but not in a case like this",
+      "rs": "a fellow who as shut up in prison for life might do it he said but not in a case like this"
+    },
+    {
+      "idx": 28,
+      "ref": "stop here till sir risdon comes down and tell him i'm very sorry that we should have cleared out last night only a born fool saw jerry nandy's lobster boat coming into the cove and came running to say it was a party from the cutter yes father",
+      "beam": "stop here till sir rysdon comes down and tell him i'm very sorry that we shoul have cleared out last night only a born fool saw jerry nandy's lobsterboat coming into the cove and came running to say it was a party from the cutter yes father",
+      "sf": "stop here till sir rysdon comes down and tell him i'm very sorry that we shoul have cleared out last night only a born fool saw jerry nandy's lobsterboat coming into the cove and came running to say it was a party from the cutter yes father",
+      "rs": "stop here till sir rysdon comes down and tell him i'm very sorry that we shoul have cleared out last night only a born fool saw jerry nandy's lobster boat coming into the cove and came running to say it was a party from the cutter yes father"
+    },
+    {
+      "idx": 33,
+      "ref": "and why did andy call mister gurr father",
+      "beam": "and why did andy call mister gurfather",
+      "sf": "and why did andy call mister gur father",
+      "rs": "and why did andy call mister gur father"
+    },
+    {
+      "idx": 67,
+      "ref": "it was your turn yesterday it's mine to day what a game",
+      "beam": "it was your turn yesterday it's mine today what a game",
+      "sf": "it was your turn yesterday it's mine today what a game",
+      "rs": "it was your turn yesterday it's mine to day what a game"
+    },
+    {
+      "idx": 79,
+      "ref": "that's right of course well armed",
+      "beam": "that's right of course willamed",
+      "sf": "that's right of course will amed",
+      "rs": "that's right of course will amed"
+    },
+    {
+      "idx": 81,
+      "ref": "awkward bit o country sir six miles row before you can find a place to land",
+      "beam": "alkward but a country sir six miles oro before you cand find a place to land",
+      "sf": "alkward but a country sir six miles or o before you cand find a place to land",
+      "rs": "alkward but a country sir six miles or o before you cand find a place to land"
+    },
+    {
+      "idx": 88,
+      "ref": "no wait another half hour",
+      "beam": "no where another anda half hour",
+      "sf": "no where another anda half hour",
+      "rs": "no where another an a half hour"
+    },
+    {
+      "idx": 103,
+      "ref": "he swung round walked aft and began sweeping the shore again with his glass while the master and dick exchanged glances which meant a great deal",
+      "beam": "he swung round walked aff and began sweeping the shore again with his glass while the master and dick exchanged glances which met agree deal",
+      "sf": "he swung round walked aff and began sweeping the shore again with his glass while the master and dick exchanged glances which met a gree deal",
+      "rs": "he swung round walked aff and began sweeping the shore again with his glass while the master and dick exchanged glances which met a gree deal"
+    },
+    {
+      "idx": 105,
+      "ref": "pipe away the men to that boat there he said and as the crew sprang in",
+      "beam": "pip away the men to that boat there he said and as the crewsprang in",
+      "sf": "pip away the men to that boat there he said and as the crewsprang in",
+      "rs": "pip away the men to that boat there he said and as the crew sprang in"
+    }
+  ],
+  "greedy_earn": {
+    "wer": 0.55,
+    "cer": 0.25583910034602075
+  },
+  "beam_earn": {
+    "wer": 0.5493975903614458,
+    "cer": 0.2538386678200692
+  },
+  "sf_earn": {
+    "wer": 0.5596385542168675,
+    "cer": 0.25502811418685123
+  },
+  "rs_earn": {
+    "wer": 0.5533132530120481,
+    "cer": 0.2537846020761246
+  },
+  "sf_libri_best": {
+    "wer": 0.10999755560987534,
+    "cer": 0.037449735962404924
+  },
+  "rs_libri_best": {
+    "wer": 0.10999755560987534,
+    "cer": 0.03740128869725304
+  },
+  "temp_earn_greedy": {
+    "0.5": {
+      "wer": 0.55,
+      "cer": 0.25583910034602075
+    },
+    "1.0": {
+      "wer": 0.55,
+      "cer": 0.25583910034602075
+    },
+    "1.5": {
+      "wer": 0.55,
+      "cer": 0.25583910034602075
+    },
+    "2.0": {
+      "wer": 0.55,
+      "cer": 0.25583910034602075
+    }
+  },
+  "temp_earn_sf": {
+    "0.5": {
+      "wer": 0.553012048192771,
+      "cer": 0.2554606401384083
+    },
+    "1.0": {
+      "wer": 0.5596385542168675,
+      "cer": 0.25502811418685123
+    },
+    "1.5": {
+      "wer": 0.5713855421686747,
+      "cer": 0.25583910034602075
+    },
+    "2.0": {
+      "wer": 0.5903614457831325,
+      "cer": 0.25897491349480967
+    }
+  },
+  "fin_sf_libri": {
+    "wer": 0.1107308726472745,
+    "cer": 0.037788866818468096
+  },
+  "fin_sf_earn": {
+    "wer": 0.5412650602409639,
+    "cer": 0.2528114186851211
+  },
+  "fin_rs_libri": {
+    "wer": 0.10999755560987534,
+    "cer": 0.037449735962404924
+  },
+  "fin_rs_earn": {
+    "wer": 0.552710843373494,
+    "cer": 0.2536764705882353
+  },
+  "cache_files": {
+    "libri": "cache/librispeech_test_other_logits.pt",
+    "earn": "cache/earnings22_test_logits.pt"
+  }
+}
